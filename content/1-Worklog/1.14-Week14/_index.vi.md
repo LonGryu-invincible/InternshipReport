@@ -1,15 +1,11 @@
 ---
 title: "Worklog Tuần 14"
-date: 2026-11-28
+date: 2026-12-14
 weight: 14
 chapter: false
 pre: " <b> 1.14. </b> "
 ---
 
-**Thời gian:** 14/12/2026.
+**Thời gian:** Thứ Hai, 14/12/2026.
 
-**Ngày nộp Workshop:** 28/11/2026.
-
-**Ngày kết thúc thực tập chính thức:** 14/12/2026.
-
-Giai đoạn này diễn ra sau ngày nộp Workshop và nằm ngoài phạm vi bản nhật ký đã chốt. Nội dung sẽ được bổ sung theo công việc thực tế; không ghi nhận trước các nhiệm vụ hay thành tựu.
+Đây là ngày kết thúc thực tập chính thức. Nội dung công việc sẽ được cập nhật sau ngày 14/12.
