@@ -1,12 +1,13 @@
+
 ---
 title: "Nhật ký công việc"
-date: 2026-11-28
+date: 2026-12-12
 weight: 1
 chapter: false
 pre: " <b> 1. </b> "
 ---
 
-**Trong trang này**, em sẽ giới thiệu chi tiết về Nhật ký công việc của mình. Nội dung ghi nhận quá trình thực tập đến ngày nộp Workshop: từ cách thức em tiếp cận và hoàn thành các nhiệm vụ, thời lượng cụ thể của chương trình, cho đến những công việc và kỹ năng thực tế mà em đã tích lũy được trong suốt khoảng thời gian vừa qua:
+**Trong trang này**, em trình bày nhật ký công việc trong suốt quá trình thực tập, bao gồm các nội dung học tập, bài Lab thực hành, đóng góp vào dự án cùng những kiến thức và kỹ năng đã tích lũy được.
 
 **Week 1:** [Kiến thức nền tảng AWS, tài khoản, IAM & VPC/VPN](1.1-week1/)
 
@@ -30,12 +31,14 @@ pre: " <b> 1. </b> "
 
 **Week 11:** [Release production, AWS Pricing Calculator, giám sát và nộp Workshop](1.11-week11/)
 
-**Week 12:** [30/11–04/12 — Sau ngày nộp Workshop](1.12-week12/)
+**Week 12:** [Python, Xử lý ngôn ngữ tự nhiên & Kỳ thi thực hành NLP301c](1.12-week12/)
 
-**Week 13:** [07/12–11/12 — Sau ngày nộp Workshop](1.13-week13/)
+**Week 13:** [VPC Flow Logs, Grafana, Amazon Bedrock & RAG](1.13-week13/)
 
 **Week 14:** [14/12/2026 — Kết thúc kỳ thực tập](1.14-week14/)
 
 **Thời gian thực tập chính thức:** 14/09/2026 – 14/12/2026.
 
-**Ngày nộp Workshop:** 28/11/2026. Nhật ký Week 1–11 ghi nhận công việc đã hoàn thành đến ngày nộp. Week 12–14 nằm ngoài phạm vi thời gian của bản nộp này; sẽ cập nhật theo thực tế.
+**Ngày nộp Workshop:** 28/11/2026.
+
+**Cập nhật lần cuối:** 12/12/2026. Worklog Week 12 và Week 13 được bổ sung sau ngày nộp Workshop. Week 14 sẽ được cập nhật sau ngày kết thúc thực tập.
