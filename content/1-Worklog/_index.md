@@ -1,12 +1,13 @@
+
 ---
 title: "Worklog"
-date: 2026-11-28
+date: 2026-12-12
 weight: 1
 chapter: false
 pre: " <b> 1. </b> "
 ---
 
-**On this page**, I will provide a detailed overview of my Worklog. It covers my internship journey up to the Workshop submission date, including how I approached and completed assigned tasks, the duration of the program, and the practical experience and skills I gained throughout the internship:
+**On this page**, I provide an overview of my internship Worklog, including learning activities, practical labs, project contributions, and the knowledge and skills gained throughout the internship.
 
 **Week 1:** [AWS Fundamentals, Account Setup, IAM & VPC/VPN](1.1-week1/)
 
@@ -30,12 +31,14 @@ pre: " <b> 1. </b> "
 
 **Week 11:** [Production Release, AWS Pricing Calculator, Monitoring & Workshop Submission](1.11-week11/)
 
-**Week 12:** [30 November–4 December — After Workshop submission](1.12-week12/)
+**Week 12:** [Python, Natural Language Processing & NLP301c Practical Exam](1.12-week12/)
 
-**Week 13:** [7–11 December — After Workshop submission](1.13-week13/)
+**Week 13:** [VPC Flow Logs, Grafana, Amazon Bedrock & RAG](1.13-week13/)
 
 **Week 14:** [14 December 2026 — Internship end date](1.14-week14/)
 
 **Official internship period:** 14 September–14 December 2026.
 
-**Workshop submission date:** 28 November 2026. Weeks 1–11 record completed work up to submission. Weeks 12–14 fall outside the reporting cutoff and will be updated based on actual activities.
+**Workshop submission date:** 28 November 2026.
+
+**Last updated:** 12 December 2026. Weeks 12 and 13 were added after the Workshop submission. Week 14 will be updated after the final internship day.
